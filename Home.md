@@ -3,7 +3,8 @@ This document is written by [Hao Xu](https://www.researchgate.net/profile/Hao_Xu
 The authors of CAFE include [Yuqi Bai](http://yuqibai.net), [Hao Xu](https://www.researchgate.net/profile/Hao_Xu31), Ke Yan, Chang Xiao, Sha Li etc.    
 If you have any questions about CAFE, please send email to us.    
 Email:xuhao13@mails.tsinghua.edu.cn      
-Address:Center for Earth System Science,Tsinghua University,Beijing,China,100084
+Address:Center for Earth System Science,Tsinghua University,Beijing,China,100084     
+CAFE includes THREE Repositories: [CAFE_NODE](https://github.com/THU-EarthInformationScienceLab/CAFE_NODE),[CAFE_SCRIPTS](https://github.com/THU-EarthInformationScienceLab/CAFE_SCRIPTS) and [CAFE_PORTAL](https://github.com/THU-EarthInformationScienceLab/CAFE_PORTAL)
 
 
 ##Introduction
